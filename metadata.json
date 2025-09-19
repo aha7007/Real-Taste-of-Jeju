@@ -1,0 +1,5 @@
+{
+  "name": "Real Taste of Jeju",
+  "description": "An application to help users discover and explore authentic local restaurants in Jeju Island. Features include menu-based recommendations, random suggestions, and a personal visit history log.",
+  "requestFramePermissions": []
+}
