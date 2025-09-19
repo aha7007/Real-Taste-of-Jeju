@@ -1,4 +1,3 @@
-
 import React from 'react';
 import { Tab } from '../types';
 import { HomeIcon } from './icons/HomeIcon';
@@ -33,7 +32,7 @@ const NavItem: React.FC<{
 
 export const BottomNav: React.FC<BottomNavProps> = ({ activeTab, setActiveTab }) => {
   return (
-    <div className="fixed bottom-0 left-0 right-0 h-16 bg-white/80 backdrop-blur-sm shadow-[0_-2px_10px_rgba(0,0,0,0.1)] flex justify-around items-center">
+    <div className="fixed bottom-0 left-0 right-0 h-16 bg-white/80 backdrop-blur-sm shadow-[0_-2px_10px_rgba(0,0,0,0.1)] flex justify-around items-center z-[10000]">
       <NavItem
         label="홈"
         icon={<HomeIcon className="w-6 h-6" />}
